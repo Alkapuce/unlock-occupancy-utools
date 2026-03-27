@@ -81,11 +81,6 @@ scripts/              构建、检查、发布脚本
 tests/                轻量 Node 测试
 ```
 
-## 设计边界
-
-- 这个项目优先保持小而直接，不引入重型工程化配置
-- `package/assets/` 和 `package/index.html` 属于构建产物，不作为源码维护
-- 公开仓库以源码、脚本和文档为主，发布包通过 `bun run release` 生成
 
 ## License
 
