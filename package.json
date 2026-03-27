@@ -3,8 +3,13 @@
   "version": "1.0.0",
   "description": "A uTools plugin that releases file and folder locks by terminating the processes or services holding them.",
   "author": "qpj",
+  "homepage": "https://github.com/Alkapuce/unlock-occupancy-utools",
   "license": "MIT",
   "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Alkapuce/unlock-occupancy-utools.git"
+  },
   "type": "module",
   "scripts": {
     "predev": "node ./scripts/sync-plugin-assets.mjs",

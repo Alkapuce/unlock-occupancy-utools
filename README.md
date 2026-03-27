@@ -2,6 +2,8 @@
 
 一个面向 `uTools` 的小工具插件，用来结束正在占用文件或文件夹的进程/服务，方便继续重命名、移动或删除目标。
 
+GitHub: `https://github.com/Alkapuce/unlock-occupancy-utools`
+
 这个仓库现在是自洽的：
 
 - 前端源码在 `src/`

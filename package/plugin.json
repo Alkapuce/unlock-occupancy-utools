@@ -2,7 +2,7 @@
   "pluginName": "解除占用",
   "description": "结束占用目标的进程或服务，让文件和文件夹恢复到未被占用状态。",
   "author": "qpj",
-  "homepage": "https://www.u-tools.cn/",
+  "homepage": "https://github.com/Alkapuce/unlock-occupancy-utools",
   "version": "1.0.0",
   "main": "index.html",
   "preload": "preload.js",
