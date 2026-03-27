@@ -1,0 +1,28 @@
+{
+  "name": "unlock-occupancy-utools",
+  "version": "1.0.0",
+  "description": "A uTools plugin that releases file and folder locks by terminating the processes or services holding them.",
+  "author": "qpj",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node ./scripts/sync-plugin-assets.mjs",
+    "dev": "vite",
+    "prebuild": "node ./scripts/sync-plugin-assets.mjs",
+    "build": "node ./scripts/build-app.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node ./scripts/check-project.mjs",
+    "release": "node ./scripts/release-plugin.mjs",
+    "clean": "node ./scripts/sync-plugin-assets.mjs --clean"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "esbuild": "^0.25.10",
+    "vite": "^5.4.11"
+  }
+}

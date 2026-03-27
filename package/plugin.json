@@ -1,0 +1,43 @@
+{
+  "pluginName": "解除占用",
+  "description": "结束占用目标的进程或服务，让文件和文件夹恢复到未被占用状态。",
+  "author": "qpj",
+  "homepage": "https://www.u-tools.cn/",
+  "version": "1.0.0",
+  "main": "index.html",
+  "preload": "preload.js",
+  "logo": "logo.png",
+  "platform": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
+  "features": [
+    {
+      "code": "unlock-occupancy-files",
+      "explain": "解除所选文件或文件夹的占用",
+      "cmds": [
+        {
+          "type": "files",
+          "label": "解除占用"
+        }
+      ]
+    },
+    {
+      "code": "unlock-occupancy-keyword",
+      "explain": "手动输入路径后解除占用",
+      "cmds": [
+        "解除占用",
+        "unlock occupancy",
+        "unlock"
+      ]
+    }
+  ],
+  "pluginSetting": {
+    "single": true,
+    "height": 720
+  },
+  "development": {
+    "main": "http://127.0.0.1:5173/index.html"
+  }
+}
